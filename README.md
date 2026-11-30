@@ -38,6 +38,7 @@ This rule is a design choice, not something from the paper, and it has not been 
 
 ## Setup
 this is for windows:
+if on windows change on line 55 of smoke_test.py from open(vocab_file, 'w').write('\n'.join(vocab) + '\n') to open(vocab_file, 'w', encoding='utf-8').write('\n'.join(vocab) + '\n') or $env:PYTHONUTF8 = "1"
 conda create -n jointmatch python=3.8 -y
 conda activate jointmatch
 conda install pytorch==1.12.1 torchvision==0.13.1 torchaudio==0.12.1 -c pytorch
